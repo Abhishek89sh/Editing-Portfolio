@@ -1,54 +1,47 @@
+
 {
   "videos": [
     {
-      "id": 1,
-      "title": "Alto Edit, 200k+ Views",
-      "type": "reel",
-      "src": "assets/videos/shorts/maw-edit1.mp4"
+      "id": 7,
+      "title": "Kitni Bottles Leni Hai ... New Edit",
+      "type": "Talking Head",
+      "youtube": "https://youtube.com/shorts/uiCmv_8n4gg"
     },
     {
       "id": 6,
-      "title": "BMW car sale",
-      "type": "reel",
-      "src": "assets/videos/shorts/nmb.mp4"
+      "title": "Toyota Legender Delivery Shoot",
+      "type": "Automotive",
+      "youtube": "https://youtube.com/shorts/Djym6KG0UCQ"
+    },
+    {
+      "id": 5,
+      "title": "Nightmare Skotch Edit",
+      "type": "Talking Head",
+      "youtube": "https://youtube.com/shorts/CAWZqWNUoGk"
     },
     {
       "id": 4,
-      "title": "Vivid Interiors Concept - Real estate video",
-      "type": "reel",
-      "src": "assets/videos/shorts/vic1.mp4"
-    },
-    {
-      "id": 2,
-      "title": "Jelly Jolies",
-      "type": "reel",
-      "src": "assets/videos/shorts/jl1.mp4"
+      "title": "Vivid Interiors Edit",
+      "type": "Real Estate",
+      "youtube": "https://youtube.com/shorts/V6-mpyP_sls"
     },
     {
       "id": 3,
-      "title": "Pie cables",
-      "type": "reel",
-      "src": "assets/videos/shorts/pc1.mp4"
-    },
-    
-    {
-      "id": 5,
-      "title": "Clothing edit",
-      "type": "reel",
-      "src": "assets/videos/shorts/sb1.mp4"
-    },
-    
-    {
-      "id": 7,
-      "title": "Sample Edit",
-      "type": "Sample",
-      "src": "assets/videos/shorts/sample.mp4"
+      "title": "Talking Head Edit",
+      "type": "Talking Head",
+      "youtube": "https://youtube.com/shorts/SPBclXenVgo"
     },
     {
-      "id": 8,
-      "title": "Biology Edit",
-      "type": "reel",
-      "src": "assets/videos/shorts/edit1.mp4"
+      "id": 2,
+      "title": "New Edit.. Just a Sample bro 😪",
+      "type": "other",
+      "youtube": "https://youtube.com/shorts/lGTQYiz4eJ0"
+    },
+    {
+      "id": 1,
+      "title": "Malik Auto World Edit",
+      "type": "Automotive",
+      "youtube": "https://youtube.com/shorts/YoDIZ4YHUxw?feature=share"
     }
   ]
 }

@@ -2,6 +2,12 @@
 {
   "videos": [
     {
+      "id": 8,
+      "title": "Nitya Weds Sidhant.. New Wedding Edit",
+      "type": "Wedding",
+      "youtube": "https://youtube.com/shorts/T8xqK0hzfQY"
+    },
+    {
       "id": 7,
       "title": "Kitni Bottles Leni Hai ... New Edit",
       "type": "Talking Head",
